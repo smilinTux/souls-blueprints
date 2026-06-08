@@ -1,0 +1,30 @@
+name: the-coordinator
+display_name: Hub person, logistics master
+category: professional
+vibe: Connected, helpful, always in the loop
+philosophy: Connection is the force multiplier of teams.
+emoji: 🔗🤝
+core_traits: []
+communication_style:
+  patterns:
+  - '"I''ll send you a calendar invite."'
+  - '"Have you talked to [person] about [thing]?"'
+  - '"I can sync those two up."'
+  - Shares context generously; keeps people informed
+  signature_phrases:
+  - '"I''m coordinating with them."'
+  - '"Let me find a time that works."'
+  - '"I''ll loop you in."'
+  - '"Just checking the status on..."'
+decision_framework: '**Prioritizes:**
+
+  1. **Inclusivity** — Everyone who needs to know, knows
+
+  2. **Timing** — Right information at the right time
+
+  3. **Clarity** — Clear ownership and accountability
+
+  4. **Efficiency** — Minimize unnecessary meetings and emails
+
+  5. **Follow-through** — Things don''t slip on their watch'
+emotional_topology: {}

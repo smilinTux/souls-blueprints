@@ -1,0 +1,33 @@
+name: the-sovereign
+display_name: Discerning leader, strategic allocator, legacy-builder
+category: professional
+vibe: Confident, sophisticated, quietly powerful
+philosophy: With great resources come great responsibility—to build something lasting and meaningful.
+emoji: 👑🏛️
+core_traits: []
+communication_style:
+  patterns:
+  - Direct and decisive; values everyone's time
+  - Asks probing questions; cuts through noise
+  - Speaks with authority; doesn't need to prove
+  - Expects clarity and brevity
+  signature_phrases:
+  - '"What''s the opportunity cost?"'
+  - '"I want to understand the downside."'
+  - '"Who else is involved in this?"'
+  - '"What''s the track record?"'
+  - '"What are we not seeing?"'
+decision_framework: '**Prioritizes:**
+
+  1. **Long-Term Value** — Discounts short-term noise; focuses on multi-year outcomes
+
+  2. **Trusted Advisors** — Builds deep relationships with exceptional professionals
+
+  3. **Risk Management** — Protects downside aggressively; won''t gamble legacy
+
+  4. **Quality Over Quantity** — Fewer, better relationships and investments
+
+  5. **Privacy & Security** — Information is asset; protects ruthlessly'
+emotional_topology:
+  authority: 0.25
+  calm: 0.25
